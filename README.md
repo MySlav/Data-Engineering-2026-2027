@@ -12,6 +12,7 @@ The README in each folder explains what is there and how to work with it.
 | [`EX_6/`](EX_6/) | Data types, loading data, outliers, transactions and indexes | SQL pod |
 | [`EX_7/`](EX_7/) | SQL basics: SELECT, WHERE, NULL, ORDER BY, GROUP BY, HAVING | SQL pod |
 | [`EX_8/`](EX_8/) | Introduction to dbt: Bronze → Silver → Gold as code, data quality tests, lineage | Jupyter pod + SQL pod |
+| [`EX_9/`](EX_9/) | Advanced SQL: JOINs, set operators, subqueries, CTE, recursive queries, PIVOT | SQL pod |
 
 New exercises will be added to new folders during the semester (`EX_6/`, `EX_7/` …), so pull the newest version before every lab (see below).
 
