@@ -14,6 +14,7 @@ The README in each folder explains what is there and how to work with it.
 | [`EX_8/`](EX_8/) | Introduction to dbt: Bronze → Silver → Gold as code, data quality tests, lineage | Jupyter pod + SQL pod |
 | [`EX_9/`](EX_9/) | Advanced SQL: JOINs, set operators, subqueries, CTE, recursive queries, PIVOT | SQL pod |
 | [`EX_10/`](EX_10/) | Window functions, ROLLUP / CUBE, execution plans (EXPLAIN), data standardization | SQL pod |
+| [`EX_11/`](EX_11/) | Data normalization (linear, z-score, log scaling), clipping, scrubbing and binning | Jupyter pod |
 
 New exercises will be added to new folders during the semester (`EX_6/`, `EX_7/` …), so pull the newest version before every lab (see below).
 
